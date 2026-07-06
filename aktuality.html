@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aktuality — IRON GYM Brno</title>
+  <meta name="description" content="Novinky a aktuality z IRON GYM Brno." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@600;700&family=Barlow+Semi+Condensed:wght@400;600&subset=latin-ext&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="img/logo-small.png" />
+  <link rel="apple-touch-icon" href="img/logo-small.png" />
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header>
+  <nav class="nav" role="navigation" aria-label="Hlavní navigace">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="IRON GYM Brno – domovská stránka">
+        <img src="img/logo-small.png" alt="" class="nav__logo-mark" />
+        <span class="nav__logo-text">IRON <em>GYM</em></span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"       class="nav__link">Domů</a></li>
+        <li><a href="index.html#cenik" class="nav__link">Ceník</a></li>
+        <li><a href="aktuality.html"   class="nav__link active">Aktuality</a></li>
+        <li><a href="kontakt.html"     class="nav__link">Kontakt</a></li>
+      </ul>
+      <a href="tel:+420606497467" class="nav__phone">+420 606 497 467</a>
+      <button class="nav__hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="mobile-nav" role="dialog" aria-label="Mobilní menu">
+    <ul class="nav__mobile-links" role="list">
+      <li><a href="index.html">Domů</a></li>
+      <li><a href="index.html#cenik">Ceník</a></li>
+      <li><a href="aktuality.html">Aktuality</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+    <a href="tel:+420606497467" class="nav__mobile-phone">+420 606 497 467</a>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-hero">
+    <div class="page-hero__ghost" aria-hidden="true">AKTUALITY</div>
+    <div class="container page-hero__content">
+      <span class="tape">NOVINKY</span>
+      <h1 class="page-hero__heading">Aktu<span>ality</span></h1>
+      <p class="page-hero__sub">Změny provozu, zrušené lekce, důležité informace</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       NEWS GRID
+
+       JAK PŘIDAT NOVINKU:
+       Zkopírujte jeden blok <article class="news-card"> a vložte
+       ho NA ZAČÁTEK .news-grid (nejnovější nahoře). Upravte:
+         - .news-card__date-tape  -> datum zobrazení v češtině
+         - .news-card__title      -> nadpis
+         - .news-card__teaser     -> jednořádkové shrnutí
+       ============================================================ -->
+  <section class="news-section" aria-label="Seznam aktualit">
+    <div class="container">
+      <div class="news-grid">
+
+        <!-- NEWS ITEM 1 — nejnovější nahoře -->
+        <article class="news-card reveal" data-date="2026-06-29">
+          <div class="news-card__date-badge">
+            <span class="news-card__date-tape">29. 6. 2026</span>
+          </div>
+          <div class="news-card__body">
+            <h2 class="news-card__title">Státní svátky 5. a 6. července 2026</h2>
+            <p class="news-card__teaser">Informace o provozní době fitka o nadcházejícím státním svátku.</p>
+          </div>
+          <div class="news-card__footer">
+            <a href="#" class="news-card__link">ZJISTIT VÍCE</a>
+          </div>
+        </article>
+
+        <article class="news-card reveal reveal--delay-1" data-date="2026-06-29">
+          <div class="news-card__date-badge">
+            <span class="news-card__date-tape">29. 6. 2026</span>
+          </div>
+          <div class="news-card__body">
+            <h2 class="news-card__title">Rozpis lekcí na letní prázdniny</h2>
+            <p class="news-card__teaser">Skupinové lekce jedou i přes léto. Podívejte se na aktuální rozvrh platný od července do srpna.</p>
+          </div>
+          <div class="news-card__footer">
+            <a href="#" class="news-card__link">ZJISTIT VÍCE</a>
+          </div>
+        </article>
+
+        <article class="news-card reveal reveal--delay-2" data-date="2026-06-23">
+          <div class="news-card__date-badge">
+            <span class="news-card__date-tape">23. 6. 2026</span>
+          </div>
+          <div class="news-card__body">
+            <h2 class="news-card__title">Tabata 24. června zrušená</h2>
+            <p class="news-card__teaser">Lekce Tabata v úterý 24. 6. se nekoná z důvodu dovolené instruktorky.</p>
+          </div>
+          <div class="news-card__footer">
+            <a href="#" class="news-card__link">ZJISTIT VÍCE</a>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-date="2026-06-17">
+          <div class="news-card__date-badge">
+            <span class="news-card__date-tape">17. 6. 2026</span>
+          </div>
+          <div class="news-card__body">
+            <h2 class="news-card__title">DŮLEŽITÉ: Změna provozu</h2>
+            <p class="news-card__teaser">Upozornění na dočasnou změnu provozní doby. Přečtěte si podrobnosti.</p>
+          </div>
+          <div class="news-card__footer">
+            <a href="#" class="news-card__link">ZJISTIT VÍCE</a>
+          </div>
+        </article>
+
+        <article class="news-card reveal reveal--delay-1" data-date="2026-05-10">
+          <div class="news-card__date-badge">
+            <span class="news-card__date-tape">10. 5. 2026</span>
+          </div>
+          <div class="news-card__body">
+            <h2 class="news-card__title">Tabata 10. května se ruší</h2>
+            <p class="news-card__teaser">Nedělní lekce Tabata 10. 5. se z organizačních důvodů nekoná. Omlouváme se.</p>
+          </div>
+          <div class="news-card__footer">
+            <a href="#" class="news-card__link">ZJISTIT VÍCE</a>
+          </div>
+        </article>
+
+        <article class="news-card reveal reveal--delay-2" data-date="2026-05-07">
+          <div class="news-card__date-badge">
+            <span class="news-card__date-tape">7. 5. 2026</span>
+          </div>
+          <div class="news-card__body">
+            <h2 class="news-card__title">Otevírací doba 8. až 10. května 2026</h2>
+            <p class="news-card__teaser">Provozní doba o prodlouženém víkendu kolem státního svátku 8. května.</p>
+          </div>
+          <div class="news-card__footer">
+            <a href="#" class="news-card__link">ZJISTIT VÍCE</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<footer class="footer" role="contentinfo">
+  <div class="footer__ghost" aria-hidden="true">IRON GYM</div>
+  <div class="container footer__inner">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="footer__logo"><img src="img/logo-large.png" alt="IRON GYM Brno" /></a>
+        <p class="footer__tagline">Fitness centrum v Brně. Otevřeno každý den. Žádné smlouvy.</p>
+      </div>
+      <div>
+        <span class="footer__col-title">NAVIGACE</span>
+        <ul class="footer__nav-links" role="list">
+          <li><a href="index.html">Domů</a></li>
+          <li><a href="index.html#cenik">Ceník</a></li>
+          <li><a href="aktuality.html">Aktuality</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="footer__col-title">KONTAKT</span>
+        <div class="footer__contact-items">
+          <div class="footer__contact-item">Řezáčova 5, 624 00 Brno</div>
+          <div class="footer__contact-item"><a href="tel:+420606497467">+420 606 497 467</a></div>
+          <div class="footer__contact-item"><a href="mailto:iron-gym@seznam.cz">iron-gym@seznam.cz</a></div>
+        </div>
+      </div>
+      <div>
+        <span class="footer__col-title">OTEVÍRACÍ DOBA</span>
+        <dl class="footer__hours-list">
+          <div class="footer__hours-item"><dt>Po Pá</dt><dd>6:00 22:00</dd></div>
+          <div class="footer__hours-item"><dt>So Ne</dt><dd>8:00 20:00</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">2026 IRON GYM Brno. Všechna práva vyhrazena.</p>
+      <div class="footer__social">
+        <a href="#">FACEBOOK</a>
+        <a href="#">INSTAGRAM</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

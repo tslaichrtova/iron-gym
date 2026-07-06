@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRON GYM Brno — Fitko bez smluv, bez keců</title>
+  <meta name="description" content="IRON GYM Brno, Řezáčova 5. Fitness centrum bez smluv, otevřeno každý den." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@600;700&family=Barlow+Semi+Condensed:wght@400;600&subset=latin-ext&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="img/logo-small.png" />
+  <link rel="apple-touch-icon" href="img/logo-small.png" />
+</head>
+<body>
+
+<!-- Grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header>
+  <nav class="nav" role="navigation" aria-label="Hlavní navigace">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="IRON GYM Brno – domovská stránka">
+        <img src="img/logo-small.png" alt="" class="nav__logo-mark" />
+        <span class="nav__logo-text">IRON <em>GYM</em></span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"       class="nav__link">Domů</a></li>
+        <li><a href="#cenik"           class="nav__link">Ceník</a></li>
+        <li><a href="aktuality.html"   class="nav__link">Aktuality</a></li>
+        <li><a href="kontakt.html"     class="nav__link">Kontakt</a></li>
+      </ul>
+      <a href="tel:+420606497467" class="nav__phone">+420 606 497 467</a>
+      <button class="nav__hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="mobile-nav" role="dialog" aria-label="Mobilní menu">
+    <ul class="nav__mobile-links" role="list">
+      <li><a href="index.html">Domů</a></li>
+      <li><a href="#cenik">Ceník</a></li>
+      <li><a href="aktuality.html">Aktuality</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+    <a href="tel:+420606497467" class="nav__mobile-phone">+420 606 497 467</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" aria-label="Úvod">
+
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__monogram" aria-hidden="true">IG</div>
+    <div class="hero__scanline" aria-hidden="true"></div>
+
+    <div class="hero__content">
+
+      <img src="img/logo-large.png" alt="IRON GYM Brno" class="hero__logo" />
+
+      <div class="hero__ctas">
+        <a href="#cenik" class="btn btn--primary">ZOBRAZIT CENÍK</a>
+        <a href="kontakt.html" class="btn btn--outline">KDE NÁS NAJDETE</a>
+      </div>
+
+      <!-- UPDATE HOURS HERE — edit hero__hours-entry elements below -->
+      <div class="hero__hours" aria-label="Otevírací doba">
+        <span class="hero__hours-label">OTEVÍRACÍ DOBA</span>
+        <div class="hero__hours-entries">
+          <div class="hero__hours-entry"><span>PO PÁ</span>6:00 22:00</div>
+          <div class="hero__hours-entry"><span>SO NE</span>8:00 20:00</div>
+        </div>
+      </div>
+      <!-- END HOURS -->
+
+    </div>
+  </section>
+
+  <div class="hazard" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       01 / PROČ ZROVNA MY
+       ============================================================ -->
+  <section class="section" id="proc-my" aria-labelledby="why-heading">
+    <div class="ghost" style="top:-2rem; left:0; right:0; text-align:center;" aria-hidden="true">PROČ MY</div>
+
+    <div class="container">
+      <div style="margin-bottom:3.5rem; position:relative; z-index:1;" class="reveal section-hd">
+        <span class="tape">01 / O NÁS</span>
+        <h2 class="section__heading" id="why-heading" style="margin-top:1.4rem;">
+          Proč<br>zrovna my?
+        </h2>
+        <p class="section__sub">
+          Jsme fitko, které si na nic nehraje. Makáme pro lidi, komunitu a hlavně dobrý pocit, že se posouváme.
+        </p>
+      </div>
+
+      <div class="why__rows">
+        <div class="why__row reveal reveal--delay-1">
+          <div class="why__num" aria-hidden="true">01</div>
+          <div class="why__title">ŽÁDNÉ SMLOUVY</div>
+          <div class="why__desc">Přijdeš, zaplatíš, cvičíš. Bez závazků a podmínek. Kdykoli odejdeš.</div>
+        </div>
+        <div class="why__row reveal reveal--delay-2">
+          <div class="why__num" aria-hidden="true">02</div>
+          <div class="why__title">OTEVŘENO KAŽDÝ DEN</div>
+          <div class="why__desc">Celý rok, víkendy i svátky. Trénink podle tebe, ne podle nás.</div>
+        </div>
+        <div class="why__row reveal reveal--delay-3">
+          <div class="why__num" aria-hidden="true">03</div>
+          <div class="why__title">KOMUNITA, NE KORPORÁT</div>
+          <div class="why__desc">Jsme součástí Brna. Skuteční lidé, kteří cvičí bok po boku.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="hazard" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       02 / CENÍK
+       ============================================================ -->
+  <section class="section section--dark" id="cenik" aria-labelledby="cenik-heading">
+    <div class="ghost" style="top:-1rem; left:0; right:0; text-align:center;" aria-hidden="true">CENÍK</div>
+
+    <div class="container">
+      <div style="margin-bottom:3.5rem; position:relative; z-index:1;" class="reveal section-hd">
+        <span class="tape">02 / CENÍK</span>
+        <h2 class="section__heading" id="cenik-heading" style="margin-top:1.4rem;">Ceník</h2>
+      </div>
+
+      <div class="pricing__board">
+
+        <div class="pricing__col-headers reveal">
+          <span class="pricing__col-header">VSTUPNÉ / PERMANENTKA</span>
+          <span class="pricing__col-header">ZÁKLADNÍ</span>
+          <span class="pricing__col-header">STUDENT / SENIOR</span>
+        </div>
+
+        <div class="pricing__row reveal reveal--delay-1">
+          <div class="pricing__row-name">Jednorázový vstup</div>
+          <div class="pricing__price pricing__price--base">130 Kč</div>
+          <div class="pricing__price">100 Kč</div>
+        </div>
+
+        <div class="pricing__row reveal reveal--delay-2">
+          <div class="pricing__row-name">
+            Permanentka 10 vstupů
+            <span class="pricing__row-note">platnost 2 měsíce</span>
+          </div>
+          <div class="pricing__price pricing__price--base">1 200 Kč</div>
+          <div class="pricing__price">950 Kč</div>
+        </div>
+
+        <div class="pricing__row reveal reveal--delay-3">
+          <div class="pricing__row-name">Permanentka měsíční</div>
+          <div class="pricing__price pricing__price--base">1 250 Kč</div>
+          <div class="pricing__price">1 000 Kč</div>
+        </div>
+
+        <div class="pricing__row reveal reveal--delay-4">
+          <div class="pricing__row-name">
+            Permanentka čtvrtletní
+            <span class="pricing__row-note">3 měsíce neomezeně</span>
+          </div>
+          <div class="pricing__price pricing__price--base">3 500 Kč</div>
+          <div class="pricing__price">2 800 Kč</div>
+        </div>
+
+        <div class="pricing__group-wrap reveal">
+          <span class="tape pricing__group-tape">SKUPINOVÉ LEKCE</span>
+
+          <div class="pricing__row" style="border-top:none;">
+            <div class="pricing__row-name">Jednorázový vstup na lekci</div>
+            <div class="pricing__price">150 Kč</div>
+          </div>
+
+          <div class="pricing__row">
+            <div class="pricing__row-name">
+              Permanentka 10 vstupů na lekce
+              <span class="pricing__row-note">platnost 3 měsíce</span>
+            </div>
+            <div class="pricing__price">1 300 Kč</div>
+          </div>
+
+          <p class="pricing__note">
+            * Student do věku 26 let při předložení dokladu o studiu. Sleva se vztahuje také na seniory.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="hazard" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       03 / KDE NÁS NAJDETE
+       ============================================================ -->
+  <section class="section" id="mapa" aria-labelledby="map-heading">
+    <div class="ghost" style="top:-1rem; left:0; right:0; text-align:center;" aria-hidden="true">BRNO</div>
+
+    <div class="container">
+      <div style="margin-bottom:3.5rem; position:relative; z-index:1;" class="reveal section-hd">
+        <span class="tape">03 / KDE NÁS NAJDETE</span>
+        <h2 class="section__heading" id="map-heading" style="margin-top:1.4rem;">Jak se k nám<br>dostanete</h2>
+      </div>
+
+      <div class="map-section__grid">
+        <div class="map-section__frame reveal reveal--delay-1">
+          <iframe
+            title="Mapa polohy IRON GYM Brno"
+            src="https://maps.google.com/maps?q=IRON+GYM+Brno,+%C5%98ez%C3%A1%C4%8Dova+5,+624+00+Brno&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <div class="map-section__info reveal reveal--delay-2">
+          <div>
+            <div class="map__address-heading">ŘEZÁČOVA 5, BRNO</div>
+            <div class="map__contact-list">
+              <div class="map__contact-item">Řezáčova 5, 624 00 Brno-Žabovřesky</div>
+              <div class="map__contact-item"><a href="tel:+420606497467">+420 606 497 467</a></div>
+              <div class="map__contact-item"><a href="mailto:iron-gym@seznam.cz">iron-gym@seznam.cz</a></div>
+            </div>
+          </div>
+
+          <div class="map__directions">
+            <div class="map__directions-title">JAK SE DOSTAT</div>
+            <p>Nejblíže zastávka tramvaje Žabovřeský most (linky 1, 6). Autem parkování v okolí ulice.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer__ghost" aria-hidden="true">IRON GYM</div>
+  <div class="container footer__inner">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="footer__logo"><img src="img/logo-large.png" alt="IRON GYM Brno" /></a>
+        <p class="footer__tagline">
+          Fitness centrum v Brně-Žabovřeskách.<br>
+          Otevřeno každý den. Žádné smlouvy.
+        </p>
+      </div>
+
+      <div>
+        <span class="footer__col-title">NAVIGACE</span>
+        <ul class="footer__nav-links" role="list">
+          <li><a href="index.html">Domů</a></li>
+          <li><a href="#cenik">Ceník</a></li>
+          <li><a href="aktuality.html">Aktuality</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <span class="footer__col-title">KONTAKT</span>
+        <div class="footer__contact-items">
+          <div class="footer__contact-item">Řezáčova 5<br>624 00 Brno</div>
+          <div class="footer__contact-item"><a href="tel:+420606497467">+420 606 497 467</a></div>
+          <div class="footer__contact-item"><a href="mailto:iron-gym@seznam.cz">iron-gym@seznam.cz</a></div>
+        </div>
+      </div>
+
+      <!-- FOOTER HOURS — EDIT HERE -->
+      <div>
+        <span class="footer__col-title">OTEVÍRACÍ DOBA</span>
+        <dl class="footer__hours-list">
+          <div class="footer__hours-item"><dt>Po Pá</dt><dd>6:00 22:00</dd></div>
+          <div class="footer__hours-item"><dt>So Ne</dt><dd>8:00 20:00</dd></div>
+          <div class="footer__hours-item"><dt>Otevřeno každý den</dt><dd></dd></div>
+        </dl>
+      </div>
+      <!-- END FOOTER HOURS -->
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">2026 IRON GYM Brno. Všechna práva vyhrazena.</p>
+      <div class="footer__social" aria-label="Sociální sítě">
+        <a href="#">FACEBOOK</a>
+        <a href="#">INSTAGRAM</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

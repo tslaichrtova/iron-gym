@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt — IRON GYM Brno</title>
+  <meta name="description" content="Kontakt na IRON GYM Brno. Řezáčova 5, Brno-Žabovřesky." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@600;700&family=Barlow+Semi+Condensed:wght@400;600&subset=latin-ext&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="img/logo-small.png" />
+  <link rel="apple-touch-icon" href="img/logo-small.png" />
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header>
+  <nav class="nav" role="navigation" aria-label="Hlavní navigace">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="IRON GYM Brno – domovská stránka">
+        <img src="img/logo-small.png" alt="" class="nav__logo-mark" />
+        <span class="nav__logo-text">IRON <em>GYM</em></span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"       class="nav__link">Domů</a></li>
+        <li><a href="index.html#cenik" class="nav__link">Ceník</a></li>
+        <li><a href="aktuality.html"   class="nav__link">Aktuality</a></li>
+        <li><a href="kontakt.html"     class="nav__link active">Kontakt</a></li>
+      </ul>
+      <a href="tel:+420606497467" class="nav__phone">+420 606 497 467</a>
+      <button class="nav__hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="mobile-nav" role="dialog" aria-label="Mobilní menu">
+    <ul class="nav__mobile-links" role="list">
+      <li><a href="index.html">Domů</a></li>
+      <li><a href="index.html#cenik">Ceník</a></li>
+      <li><a href="aktuality.html">Aktuality</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+    <a href="tel:+420606497467" class="nav__mobile-phone">+420 606 497 467</a>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-hero">
+    <div class="page-hero__ghost" aria-hidden="true">KONTAKT</div>
+    <div class="container page-hero__content">
+      <span class="tape">NAJDETE NÁS</span>
+      <h1 class="page-hero__heading">Kon<span>takt</span></h1>
+      <p class="page-hero__sub">Adresa, telefon, e-mail a otevírací doba</p>
+    </div>
+  </div>
+
+  <section class="kontakt-section" aria-label="Kontaktní informace">
+    <div class="container">
+      <div class="kontakt-grid">
+
+        <!-- LEFT: info -->
+        <div>
+          <div class="reveal" style="margin-bottom:3rem;">
+            <span class="tape" style="display:inline-block; margin-bottom:1.5rem;">KONTAKTNÍ ÚDAJE</span>
+            <div class="contact-block">
+              <div class="contact-item">
+                <span class="contact-item__label">ADRESA</span>
+                <span class="contact-item__value">Řezáčova 5, 624 00 Brno</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-item__label">TELEFON</span>
+                <span class="contact-item__value"><a href="tel:+420606497467">+420 606 497 467</a></span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-item__label">E-MAIL</span>
+                <span class="contact-item__value"><a href="mailto:iron-gym@seznam.cz">iron-gym@seznam.cz</a></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal reveal--delay-1" style="margin-bottom:3rem;">
+            <span class="tape" style="display:inline-block; margin-bottom:1.5rem;">OTEVÍRACÍ DOBA</span>
+            <!-- UPDATE HOURS HERE — edit table rows below -->
+            <table class="hours-table" aria-label="Otevírací doba">
+              <tbody>
+                <tr><td>Pondělí až Pátek</td><td>6:00 až 22:00</td></tr>
+                <tr><td>Sobota až Neděle</td><td>8:00 až 20:00</td></tr>
+                <tr><td>Státní svátky</td><td>viz Aktuality</td></tr>
+              </tbody>
+            </table>
+            <!-- END HOURS -->
+          </div>
+
+          <div class="reveal reveal--delay-2">
+            <span class="tape" style="display:inline-block; margin-bottom:1.5rem;">SLEDUJTE NÁS</span>
+            <div class="social-buttons">
+              <a href="#" class="social-btn">FACEBOOK</a>
+              <a href="#" class="social-btn">INSTAGRAM</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: form + map -->
+        <div>
+          <div class="reveal" style="margin-bottom:3rem;">
+            <span class="tape" style="display:inline-block; margin-bottom:1.5rem;">NAPIŠTE NÁM</span>
+
+            <div class="form-success" id="form-success" role="alert">
+              Zpráva odeslána. Ozveme se vám co nejdříve.
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="field-name">
+                  Jméno <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input class="form-input" id="field-name" name="name" type="text"
+                  placeholder="Vaše jméno" required autocomplete="name" />
+                <span class="form-error" aria-live="polite">Vyplňte prosím jméno.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-email">
+                  E-mail <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input class="form-input" id="field-email" name="email" type="email"
+                  placeholder="vas@email.cz" required autocomplete="email" />
+                <span class="form-error" aria-live="polite">Zadejte platnou e-mailovou adresu.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-message">
+                  Zpráva <span class="required" aria-hidden="true">*</span>
+                </label>
+                <textarea class="form-textarea" id="field-message" name="message"
+                  placeholder="Vaše zpráva..." required rows="5"></textarea>
+                <span class="form-error" aria-live="polite">Napište prosím zprávu.</span>
+              </div>
+
+              <button type="submit" class="btn btn--primary">ODESLAT ZPRÁVU</button>
+            </form>
+          </div>
+
+          <div class="map-section__frame reveal reveal--delay-1">
+            <iframe
+              title="Mapa polohy IRON GYM Brno"
+              src="https://maps.google.com/maps?q=IRON+GYM+Brno,+%C5%98ez%C3%A1%C4%8Dova+5,+624+00+Brno&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<footer class="footer" role="contentinfo">
+  <div class="footer__ghost" aria-hidden="true">IRON GYM</div>
+  <div class="container footer__inner">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="footer__logo"><img src="img/logo-large.png" alt="IRON GYM Brno" /></a>
+        <p class="footer__tagline">Fitness centrum v Brně. Otevřeno každý den. Žádné smlouvy.</p>
+      </div>
+      <div>
+        <span class="footer__col-title">NAVIGACE</span>
+        <ul class="footer__nav-links" role="list">
+          <li><a href="index.html">Domů</a></li>
+          <li><a href="index.html#cenik">Ceník</a></li>
+          <li><a href="aktuality.html">Aktuality</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="footer__col-title">KONTAKT</span>
+        <div class="footer__contact-items">
+          <div class="footer__contact-item">Řezáčova 5, 624 00 Brno</div>
+          <div class="footer__contact-item"><a href="tel:+420606497467">+420 606 497 467</a></div>
+          <div class="footer__contact-item"><a href="mailto:iron-gym@seznam.cz">iron-gym@seznam.cz</a></div>
+        </div>
+      </div>
+      <div>
+        <span class="footer__col-title">OTEVÍRACÍ DOBA</span>
+        <dl class="footer__hours-list">
+          <div class="footer__hours-item"><dt>Po Pá</dt><dd>6:00 22:00</dd></div>
+          <div class="footer__hours-item"><dt>So Ne</dt><dd>8:00 20:00</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">2026 IRON GYM Brno. Všechna práva vyhrazena.</p>
+      <div class="footer__social">
+        <a href="#">FACEBOOK</a>
+        <a href="#">INSTAGRAM</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
